@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+.env
+.vscode/
+.ipynb_checkpoints/
+.virtual_documents
+.venv
